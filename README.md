@@ -205,7 +205,7 @@
 &nbsp;
 [![Twitter](https://img.shields.io/badge/Twitter-@V__J__S__1-1DA1F2?style=for-the-badge&logo=x&logoColor=white)](https://x.com/V_J_S_1)
 &nbsp;
-[![Email](https://img.shields.io/badge/Email-vikram@dreamflux.ai-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:singh.vikram.1782000@gmail.com)
+[![Email](https://img.shields.io/badge/Email-singh.vikram.1782000@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:singh.vikram.1782000@gmail.com)
 
 </div>
 
